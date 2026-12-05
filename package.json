@@ -118,7 +118,7 @@
     "util-deprecate": "^1.0.2",
     "uuid": "^11.1.0",
     "webidl-conversions": "^3.0.1",
-    "websocket-driver": "^0.7.4",
+    "websocket-driver": "^0.8.3",
     "websocket-extensions": "^0.1.4",
     "whatwg-url": "^5.0.0",
     "wrap-ansi": "^7.0.0",
